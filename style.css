@@ -1,0 +1,105 @@
+
+body {
+    background-image: url("https://static.vecteezy.com/system/resources/previews/025/301/574/non_2x/abstract-polygonal-space-low-poly-dark-background-with-connecting-dots-and-lines-generative-ai-free-photo.jpg");
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #0000e9eb;
+  }
+  
+  .container {
+    
+    width: 80%;
+    margin: 0 auto;
+    max-width: 1200px;
+  }
+  
+
+  header {
+    background: #333;
+    color: #f30808;
+    padding: 20px 0;
+    text-align: center;
+  }
+  
+  header h1 {
+    margin: 0;
+  }
+  
+  header nav ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  header nav ul li {
+    display: inline;
+    margin: 0 15px;
+  }
+  
+  header nav ul li a {
+    color: #f7c603f0;
+    text-decoration: none;
+  }
+  
+  /* Sections */
+  .section {
+    padding: 60px 0;
+  }
+  
+  .section h2 {
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+
+  .project-grid {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  
+  .project {
+    background: #faf5f5;
+    padding: 20px;
+    margin: 10px;
+    flex: 1 1 calc(33.333% - 20px);
+    box-sizing: border-box;
+    text-align: center;
+  }
+  
+  
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  form label {
+    margin-bottom: 5px;
+  }
+  
+  form input, form textarea {
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+  }
+  
+  form button {
+    padding: 10px;
+    background: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+  }
+  
+  form button:hover {
+    background: #555;
+  }
+  
+    footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+  }
